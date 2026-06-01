@@ -1,0 +1,3 @@
+# Large integer
+print 1000
+print [7FFFFFFF:16]

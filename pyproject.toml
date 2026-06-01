@@ -1,0 +1,5 @@
+[project]
+name = "tc3002b-2026-501"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = []

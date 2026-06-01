@@ -1,0 +1,14 @@
+# Many sequential prints
+print 1
+print 2
+print 3
+print 4
+print 5
+print [A:16]
+print [B:16]
+print [C:16]
+print [D:16]
+print [E:16]
+print [F:16]
+print [10:16]
+print "done"

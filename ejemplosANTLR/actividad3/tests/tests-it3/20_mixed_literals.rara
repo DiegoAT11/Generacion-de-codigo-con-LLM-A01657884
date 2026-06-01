@@ -1,0 +1,4 @@
+print [FF:16] + 1
+print [A:16] × 10
+print [10:2] + [10:2]
+print 10 × [A:16]

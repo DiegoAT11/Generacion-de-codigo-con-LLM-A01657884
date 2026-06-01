@@ -1,0 +1,4 @@
+# Asignar de una variable a otra
+x <-- 42
+y <-- x
+print y

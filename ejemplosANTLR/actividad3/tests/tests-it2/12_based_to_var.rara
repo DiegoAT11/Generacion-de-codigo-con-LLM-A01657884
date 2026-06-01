@@ -1,0 +1,5 @@
+# Based number asignado a variable
+x <-- [FF:16]
+print x
+x <-- [1010:2]
+print x

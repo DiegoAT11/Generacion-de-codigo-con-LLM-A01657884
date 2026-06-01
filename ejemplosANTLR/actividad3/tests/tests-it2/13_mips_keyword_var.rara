@@ -1,0 +1,5 @@
+# Variable con nombre de instruccion MIPS
+add <-- 5
+sub <-- 3
+print add
+print sub

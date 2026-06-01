@@ -1,0 +1,6 @@
+# BASED_NUMBER literal
+# [FF:16] = 255, [1010:2] = 10, [77:8] = 63
+print [FF:16]
+print [1010:2]
+print [77:8]
+print [1A:16]

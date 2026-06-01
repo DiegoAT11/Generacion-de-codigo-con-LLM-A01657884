@@ -1,0 +1,5 @@
+# Reasignar una variable
+x <-- 10
+print x
+x <-- 99
+print x

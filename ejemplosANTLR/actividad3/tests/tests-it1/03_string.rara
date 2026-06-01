@@ -1,0 +1,4 @@
+# STRING literal
+print "hola mundo"
+print "hello world"
+print "123"

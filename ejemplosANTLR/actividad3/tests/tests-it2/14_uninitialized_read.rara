@@ -1,0 +1,2 @@
+# Leer variable sin asignar (deberia imprimir 0)
+print z
